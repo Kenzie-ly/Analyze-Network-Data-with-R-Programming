@@ -8,7 +8,7 @@ library(randomForest)
 
 
 #data import
-attacksData = read.csv("D:\\year2\\semester 1\\PFDA\\Assignment\\UNSW-NB15_uncleaned.csv")
+attacksData = read.csv("D:\\Analyze-Network-Data-with-R-Programming\\UNSW-NB15_uncleaned.csv")
 
 
 ####################Data Cleaning#####################
